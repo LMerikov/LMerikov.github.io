@@ -53,6 +53,11 @@
     stateProd2: 'In production · private code',
     nodaraText: 'An education platform to prepare for the PAES exam: classes, practice, review and mock exams in one place, free. Running in production. The code is private; the site can be opened.',
     openSite: 'Open nodara.danux.dev',
+    d4Sub: 'Service desk portal',
+    stateProd3: 'In production · private code',
+    stateProd4: 'In production · private code',
+    lbText: 'Service desk web portal: look up Active Directory users and manage GLPI tickets in one place. The screenshot uses made-up data.',
+    lbAlt: 'LBdesk main screen with a sample user’s details and ticket history',
     factsTitle: 'Education and tools',
     fEdu: 'Education',
     fEduText: 'DuocUC · Computer Programmer Analyst, graduated September 2022. DuocUC · Diploma in Cybersecurity, 2023–2024.',
@@ -68,11 +73,11 @@
   const META = {
     es: {
       title: 'Luis Baltazar Merino · Analista TI y desarrollador',
-      description: 'Analista Programador Computacional en Santiago de Chile. Soporte TI, desarrollo con Python, Flask y React, y ciberseguridad. Proyectos abiertos y uno en producción.',
+      description: 'Analista Programador Computacional en Santiago de Chile. Soporte TI, desarrollo con Python, Flask y React, y ciberseguridad. Proyectos abiertos y dos en producción.',
     },
     en: {
       title: 'Luis Baltazar Merino · IT analyst and developer',
-      description: 'Computer Programmer Analyst in Santiago, Chile. IT support, development with Python, Flask and React, and cybersecurity. Open projects and one in production.',
+      description: 'Computer Programmer Analyst in Santiago, Chile. IT support, development with Python, Flask and React, and cybersecurity. Open projects and two in production.',
     },
   }
 
